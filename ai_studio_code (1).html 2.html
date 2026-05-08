@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebube's Clearance Service | ANSU Uli</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ansublue: '#003399',
+                        ansugold: '#FFCC00',
+                        wagreen: '#25D366',
+                        opaygreen: '#00C875',
+                    },
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Neon Glow Effects */
+        .neon-green-btn {
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.4);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .neon-green-btn:hover {
+            box-shadow: 0 0 35px rgba(37, 211, 102, 0.7);
+            transform: translateY(-3px) scale(1.02);
+        }
+        .neon-blue-card {
+            box-shadow: 0 0 15px rgba(0, 51, 153, 0.1);
+            transition: all 0.3s ease;
+        }
+        .neon-blue-card:hover {
+            box-shadow: 0 10px 30px rgba(0, 51, 153, 0.2);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .reveal { opacity: 0; }
+        .reveal.active { animation: fadeInUp 0.8s ease-out forwards; }
+        
+        /* Shimmer Swipe Effect */
+        .shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+        .shimmer::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+            transform: rotate(45deg);
+            animation: shimmer-swipe 4s infinite;
+        }
+        @keyframes shimmer-swipe {
+            0% { left: -150%; }
+            100% { left: 150%; }
+        }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-900 selection:bg-ansugold selection:text-ansublue">
+
+    <!-- Sticky Navbar -->
+    <nav class="fixed w-full z-[100] bg-white/70 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="font-extrabold text-ansublue text-xl tracking-tighter flex items-center gap-2 uppercase">
+                <span class="bg-ansublue text-ansugold px-2 py-1 rounded-lg">E</span>
+                EBUBE'S <span class="text-ansugold">CLEARANCE</span>
+            </div>
+            <a href="https://wa.me/2348139249401" class="hidden md:block bg-ansublue text-white px-6 py-2 rounded-full font-bold hover:bg-opacity-90 transition shadow-lg">
+                Get Help Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-40 pb-20 overflow-hidden min-h-[80vh] flex items-center bg-white">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-ansublue/5 -skew-x-12 translate-x-20 z-0"></div>
+
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <div class="reveal">
+                <!-- Rating Stars -->
+                <div class="flex justify-center items-center gap-1 mb-6">
+                    <i data-lucide="star" class="w-5 h-5 fill-ansugold text-ansugold"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-ansugold text-ansugold"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-ansugold text-ansugold"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-ansugold text-ansugold"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-ansugold text-ansugold"></i>
+                    <span class="ml-2 font-bold text-slate-700">4.9/5 Rating</span>
+                </div>
+
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-ansugold/10 text-ansublue text-xs font-black uppercase tracking-widest mb-6">
+                    ANSU Uli Specialist
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-ansublue leading-[1.05] mb-6">
+                    Clearance Done in <br> <span class="text-ansugold">Less Than A Month.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 mb-10 leading-relaxed mx-auto max-w-2xl">
+                    We handle your school fees, faculty dues, and departmental sign-offs while you stay home. Professional, safe, and stress-free service for ANSU students.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://wa.me/2348139249401" class="shimmer neon-green-btn bg-wagreen text-white px-10 py-5 rounded-2xl font-black text-lg flex items-center justify-center gap-3 active:scale-95">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                        ORDER ON WHATSAPP
+                    </a>
+                    <a href="#services" class="bg-white text-ansublue border-2 border-slate-100 px-10 py-5 rounded-2xl font-bold text-lg flex items-center justify-center hover:bg-slate-50 transition active:scale-95">
+                        View Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-black text-ansublue mb-16 reveal uppercase tracking-tight">Our Core Services</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service Item 1 -->
+                <div class="reveal bg-white p-8 rounded-[2.5rem] neon-blue-card border border-white hover:border-ansugold/50 group transition-all">
+                    <div class="w-16 h-16 bg-ansublue/5 text-ansublue rounded-2xl flex items-center justify-center mb-8 group-hover:bg-ansublue group-hover:text-white transition-all">
+                        <i data-lucide="user-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-black text-ansublue mb-4">100L Clearance</h3>
+                    <p class="text-slate-500 mb-8 leading-relaxed">Full documentation and file submission. We handle everything for freshers in less than a month.</p>
+                    <a href="https://wa.me/2348139249401?text=Hi%20Ebube,%20I%20want%20to%20order%20100L%20Clearance" class="w-full block bg-slate-900 text-white py-4 rounded-xl font-bold hover:bg-ansublue transition shadow-lg">Order Now</a>
+                </div>
+
+                <!-- Service Item 2 -->
+                <div class="reveal bg-white p-8 rounded-[2.5rem] neon-blue-card border border-white hover:border-ansugold/50 group transition-all" style="transition-delay: 100ms">
+                    <div class="w-16 h-16 bg-ansublue/5 text-ansublue rounded-2xl flex items-center justify-center mb-8 group-hover:bg-ansublue group-hover:text-white transition-all">
+                        <i data-lucide="graduation-cap" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-black text-ansublue mb-4">Final Year</h3>
+                    <p class="text-slate-500 mb-8 leading-relaxed">Complete school sign-off and unit clearance. We finish your paperwork safely while you focus on life.</p>
+                    <a href="https://wa.me/2348139249401?text=Hi%20Ebube,%20I%20want%20to%20order%20Final%20Year%20Clearance" class="w-full block bg-slate-900 text-white py-4 rounded-xl font-bold hover:bg-ansublue transition shadow-lg">Order Now</a>
+                </div>
+
+                <!-- Service Item 3 -->
+                <div class="reveal bg-white p-8 rounded-[2.5rem] neon-blue-card border border-white hover:border-ansugold/50 group transition-all" style="transition-delay: 200ms">
+                    <div class="w-16 h-16 bg-ansublue/5 text-ansublue rounded-2xl flex items-center justify-center mb-8 group-hover:bg-ansublue group-hover:text-white transition-all">
+                        <i data-lucide="wallet" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-black text-ansublue mb-4">Fee Payments</h3>
+                    <p class="text-slate-500 mb-8 leading-relaxed">School fees, faculty dues, and department payments. We provide all official receipts instantly.</p>
+                    <a href="https://wa.me/2348139249401?text=Hi%20Ebube,%20I%20need%20help%20with%20Fee%20Payments" class="w-full block bg-slate-900 text-white py-4 rounded-xl font-bold hover:bg-ansublue transition shadow-lg">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION (SCIENCE STUDENTS) -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl font-black text-ansublue mb-4 uppercase tracking-tight">Science Student Testimonials</h2>
+                <p class="text-slate-500 font-medium italic">"Trusted by the Faculty of Science, Uli Campus."</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="reveal p-8 bg-slate-50 rounded-[2rem] border border-slate-100">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                    </div>
+                    <p class="text-slate-700 font-medium mb-6">"Between lab practicals and project writing, I had zero time for 100L clearance. Ebube handled everything perfectly in less than a month. Highly recommended for Industrial Chem students!"</p>
+                    <div class="font-black text-ansublue text-sm uppercase">Ifeanyi • <span class="text-slate-400 font-bold">Industrial Chemistry</span></div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="reveal p-8 bg-slate-50 rounded-[2rem] border border-slate-100" style="transition-delay: 100ms">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                    </div>
+                    <p class="text-slate-700 font-medium mb-6">"I was worried about my final year clearance while doing my internship. Ebube made it so easy. No more long queues at the Faculty of Science block for me."</p>
+                    <div class="font-black text-ansublue text-sm uppercase">Somto • <span class="text-slate-400 font-bold">Microbiology</span></div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="reveal p-8 bg-slate-50 rounded-[2rem] border border-slate-100" style="transition-delay: 200ms">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-ansugold text-ansugold"></i>
+                    </div>
+                    <p class="text-slate-700 font-medium mb-6">"Fast and reliable! He sorted my departmental dues and bursary clearance while I was busy with my final geology field trip. Truly a life saver in Uli campus."</p>
+                    <div class="font-black text-ansublue text-sm uppercase">Emeka • <span class="text-slate-400 font-bold">Geology</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAYMENT INFO -->
+    <section id="payment" class="py-24 bg-[#0A0A0A] relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <div class="reveal bg-ansublue rounded-[3rem] p-10 md:p-16 text-white text-center shadow-2xl">
+                <h2 class="text-3xl font-black mb-4 uppercase tracking-tighter">Safe & Secure Payment</h2>
+                <p class="text-blue-100 mb-12 opacity-80 italic">Get started today by making your transfer to the details below.</p>
+                
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-8 mb-8 backdrop-blur-sm">
+                    <p class="text-xs font-bold uppercase tracking-[0.2em] text-ansugold mb-4">Official Opay Transfer Details</p>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center text-sm border-b border-white/5 pb-2">
+                            <span class="opacity-60 uppercase font-bold">Bank</span>
+                            <span class="font-bold text-opaygreen text-lg italic">OPAY</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm border-b border-white/5 pb-2">
+                            <span class="opacity-60 uppercase font-bold">Account Name</span>
+                            <span class="font-bold text-lg">Ebube Nwude</span>
+                        </div>
+                        <div class="pt-6">
+                            <span class="text-5xl md:text-7xl font-black tracking-tighter text-white" id="accNo">8139249401</span>
+                            <button onclick="copyAcc()" class="ml-4 p-3 bg-white/10 rounded-xl hover:bg-white/20 transition active:scale-90">
+                                <i data-lucide="copy" class="w-6 h-6"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs opacity-60 uppercase font-bold tracking-widest">Always send your proof of payment to WhatsApp instantly</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-50 border-t border-slate-100 py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="font-black text-2xl text-ansublue mb-6 uppercase tracking-tighter">EBUBE'S <span class="text-ansugold">CLEARANCE</span></div>
+            <p class="text-slate-500 max-w-sm mx-auto text-sm leading-relaxed mb-10">Reliable, professional, and independent student service agent for Anambra State University, Uli Campus.</p>
+            
+            <div class="flex justify-center gap-10 mb-12">
+                <a href="https://wa.me/2348139249401" class="text-wagreen font-black hover:underline transition">+2348139249401</a>
+            </div>
+
+            <div class="text-[10px] text-slate-300 font-bold uppercase tracking-[0.3em] max-w-md mx-auto">
+                Disclaimer: EBUBE'S CLEARANCE SERVICE is not affiliated with the ANSU Management. We operate as independent service providers.
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY WHATSAPP BUTTON (NEON GLOW) -->
+    <a href="https://wa.me/2348139249401" class="fixed bottom-8 right-8 z-[100] neon-green-btn bg-wagreen text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition shimmer">
+        <i data-lucide="message-circle" class="w-8 h-8 fill-current"></i>
+    </a>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Copy Account Number
+        function copyAcc() {
+            const acc = document.getElementById('accNo').innerText;
+            navigator.clipboard.writeText(acc);
+            alert("Account Number Copied to Clipboard!");
+        }
+
+        // Entrance Animations on Scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
